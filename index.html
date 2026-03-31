@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Kumar — Full-Stack Developer</title>
+  <meta name="description" content="Nikhil Kumar is a Full-Stack Developer skilled in Python, Django, JavaScript, Node.js. GSoC 2026 aspirant contributing to Wagtail CMS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">NK<span class="logo-dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Open to opportunities — GSoC 2026
+      </div>
+      <h1 class="hero-title">
+        <span class="reveal-line"><span class="reveal-text">Hi, I'm <span class="gradient-text">Nikhil Kumar</span></span></span>
+      </h1>
+      <p class="hero-subtitle reveal">
+        Full-Stack Developer crafting robust web applications with
+        <strong>Python</strong>, <strong>Django</strong>, <strong>JavaScript</strong> & <strong>Node.js</strong>
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+    <div class="hero-float-shapes">
+      <div class="float-shape shape-1"></div>
+      <div class="float-shape shape-2"></div>
+      <div class="float-shape shape-3"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">01</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-intro">
+            I'm a <strong>first-year MCA student</strong> at Mewar University and a 2025 BCA graduate from
+            Chaudhary Charan Singh University, Meerut. I build data-driven web applications and care deeply
+            about clean architecture, documentation, and maintainable code.
+          </p>
+          <p>
+            With one year of professional IT experience at <strong>Empire Fasteners Ltd.</strong>,
+            I bring real-world engineering discipline to every project. Currently, I'm contributing to
+            <strong>Wagtail CMS</strong> as a GSoC 2026 aspirant, working on the Bakery Demo Site redesign.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="1">0</span><span class="stat-plus">yr</span>
+              <span class="stat-label">Professional Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Technologies Mastered</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual reveal">
+          <div class="about-card">
+            <div class="card-pattern"></div>
+            <div class="card-content">
+              <div class="card-icon">🎯</div>
+              <h3>Currently</h3>
+              <p>Contributing to Wagtail CMS open source & preparing for GSoC 2026</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="card-pattern"></div>
+            <div class="card-content">
+              <div class="card-icon">📍</div>
+              <h3>Location</h3>
+              <p>Vasundhara, Ghaziabad, UP, India<br/>IST (UTC+5:30)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02</span>
+        <h2 class="section-title">Tech Stack</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <h3 class="skill-category-title">Languages</h3>
+          <div class="skill-items">
+            <div class="skill-item"><span class="skill-icon">🐍</span>Python</div>
+            <div class="skill-item"><span class="skill-icon">⚡</span>JavaScript (ES6+)</div>
+            <div class="skill-item"><span class="skill-icon">🌐</span>HTML5</div>
+            <div class="skill-item"><span class="skill-icon">🎨</span>CSS3</div>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3 class="skill-category-title">Frameworks</h3>
+          <div class="skill-items">
+            <div class="skill-item"><span class="skill-icon">🟢</span>Django</div>
+            <div class="skill-item"><span class="skill-icon">🔷</span>Node.js</div>
+            <div class="skill-item"><span class="skill-icon">🅱️</span>Bootstrap</div>
+            <div class="skill-item"><span class="skill-icon">🐦</span>Wagtail CMS</div>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3 class="skill-category-title">Databases</h3>
+          <div class="skill-items">
+            <div class="skill-item"><span class="skill-icon">🐬</span>MySQL</div>
+            <div class="skill-item"><span class="skill-icon">🍃</span>MongoDB</div>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3 class="skill-category-title">Tools</h3>
+          <div class="skill-items">
+            <div class="skill-item"><span class="skill-icon">🔀</span>Git & GitHub</div>
+            <div class="skill-item"><span class="skill-icon">🐧</span>Linux</div>
+            <div class="skill-item"><span class="skill-icon">📝</span>VS Code</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card reveal" id="project-alumni">
+          <div class="project-card-inner">
+            <div class="project-number">01</div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">Python</span><span class="tag">Django</span><span class="tag">MySQL</span>
+              </div>
+              <h3 class="project-title">Alumni Management System</h3>
+              <p class="project-desc">
+                A complete alumni platform with authentication, database schema design, API routes,
+                and full contribution documentation. Built with Django backend and MySQL database.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/11evan24" class="project-link" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  Source
+                </a>
+              </div>
+            </div>
+            <div class="project-glow"></div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal" id="project-bloodbank">
+          <div class="project-card-inner">
+            <div class="project-number">02</div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Express</span>
+              </div>
+              <h3 class="project-title">Blood Bank & Donor Platform</h3>
+              <p class="project-desc">
+                A full-stack donor management system with structured data model, search/filter capabilities,
+                and architecture diagrams. Built on Node.js and MongoDB.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/11evan24" class="project-link" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  Source
+                </a>
+              </div>
+            </div>
+            <div class="project-glow"></div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal" id="project-college">
+          <div class="project-card-inner">
+            <div class="project-number">03</div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-title">College Web Application</h3>
+              <p class="project-desc">
+                A responsive, multi-page web application demonstrating layout systems,
+                DOM manipulation, and cross-browser compatibility with zero dependencies.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/11evan24/College-Project" class="project-link" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  Source
+                </a>
+                <a href="https://11evan24.github.io/College-Project" class="project-link" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live
+                </a>
+              </div>
+            </div>
+            <div class="project-glow"></div>
+          </div>
+        </article>
+
+        <!-- Project 4: Wagtail -->
+        <article class="project-card featured reveal" id="project-wagtail">
+          <div class="project-card-inner">
+            <div class="project-number">04</div>
+            <div class="project-badge">GSoC 2026</div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">Python</span><span class="tag">Django</span><span class="tag">Wagtail</span><span class="tag">Open Source</span>
+              </div>
+              <h3 class="project-title">Wagtail Bakery Demo Redesign</h3>
+              <p class="project-desc">
+                Contributing to the Wagtail CMS open-source project. Redesigning the Bakery demo site
+                with new StreamField blocks, responsive templates, and improved developer documentation.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/wagtail/bakerydemo" class="project-link" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  Wagtail Repo
+                </a>
+              </div>
+            </div>
+            <div class="project-glow"></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04</span>
+        <h2 class="section-title">Experience & Education</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025 — Present</span>
+            <h3>MCA Student</h3>
+            <p class="timeline-org">Mewar University</p>
+            <p>Pursuing Master of Computer Applications. Actively contributing to open-source projects and preparing for GSoC 2026.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2024 — 2025</span>
+            <h3>IT Operations</h3>
+            <p class="timeline-org">Empire Fasteners Ltd.</p>
+            <p>Managed IT operations independently. Developed systematic documentation practices and honed remote-work discipline in an async environment.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2022 — 2025</span>
+            <h3>BCA Graduate</h3>
+            <p class="timeline-org">Chaudhary Charan Singh University, Meerut</p>
+            <p>Bachelor of Computer Applications. Built foundational skills in programming, databases, and web development.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-content reveal">
+        <p class="contact-text">
+          I'm always interested in new opportunities, open-source collaborations,
+          and interesting projects. Feel free to reach out!
+        </p>
+        <a href="mailto:nikhilkumar.dev25@gmail.com" class="btn btn-primary btn-lg">
+          <span>Say Hello</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <div class="contact-links">
+          <a href="https://github.com/11evan24" class="contact-link" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+          <a href="mailto:nikhilkumar.dev25@gmail.com" class="contact-link" aria-label="Email">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed & Built by <strong>Nikhil Kumar</strong> — &copy; 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
